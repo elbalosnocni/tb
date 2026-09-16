@@ -160,7 +160,7 @@ const API_URL = 'https://script.google.com/macros/s/AKfycbz9RJAgZlJB8wRlKDtaSTCV
 /* ========================================================== */
 const state={token:'',user:null,dashboard:null,filters:{},adminEmployees:[]};
 let adminEmployeeSearch='';
-const TYPES=['📢 Thông báo chung','🕐 Thời gian làm việc','💰 Lương & thưởng','🎁 Phúc lợi','🏥 Sức khỏe','🦺 An toàn / HSE','🏭 Sản xuất','📋 Nhân sự','🎉 Hoạt động công ty','⚠️ Khẩn cấp'];
+const TYPES=['📢 Thông báo chung','🕐 Thời gian làm việc','💰 Lương & thưởng','🎁 Phúc lợi','🏥 BHXH','🦺 An toàn / HSE','🏭 Sản xuất','📋 Nhân sự','🎉 Hoạt động công ty','⚠️ Khẩn cấp'];
 
 const $=id=>document.getElementById(id);
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
